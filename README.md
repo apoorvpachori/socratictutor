@@ -92,8 +92,3 @@ requirements-colab.txt        Recorded Hugging Face versions and notebook depend
 ATTRIBUTION.md                Source and adaptation details
 ```
 
-The original downloaded notebook is preserved locally as `Apoorv_Socratic_Tutor_PPO.ipynb` and excluded by `.gitignore`. Model checkpoints, downloaded datasets, generated artifacts, and credentials are also excluded. No trained adapter weights are bundled with this presentation copy.
-
-## Attribution
-
-Based on [Socratic Alignment of Small Language Models](https://github.com/VizuaraAI/RL-in-Production-Bootcamp-Resources/tree/main/phase-2/socratic-alignment), Vizuara AI Labs, RL in Production, Cohort 2026. The upstream repository describes its material as [MIT licensed](https://github.com/VizuaraAI/RL-in-Production-Bootcamp-Resources#license). See [ATTRIBUTION.md](ATTRIBUTION.md) for the source notebook and modification summary.
