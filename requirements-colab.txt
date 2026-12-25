@@ -1,0 +1,8 @@
+# The recorded experiment used Colab-provided PyTorch 2.14.1+cu130.
+# Run the notebook on a GPU runtime; this file does not install a CUDA/PyTorch build.
+transformers==4.57.6
+peft==0.22.0
+accelerate
+bitsandbytes
+numpy
+matplotlib

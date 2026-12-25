@@ -1,0 +1,59 @@
+{
+  "run_name": "ppo_baseline_seed0",
+  "source": "Saved outputs in Apoorv_Socratic_Tutor_PPO.ipynb; no training rerun during cleanup.",
+  "evaluation_split": "60 practice questions from SocraticBench",
+  "precision": "Judge and composite scores retain the one-decimal precision of printed outputs. Diagnostic leakage and question fractions retain available precision; other diagnostics retain their printed precision.",
+  "environment": {
+    "gpu": "Tesla T4",
+    "gpu_memory_gb": 15.6,
+    "transformers": "4.57.6",
+    "peft": "0.22.0",
+    "torch": "2.14.1+cu130",
+    "weights_dtype": "float32"
+  },
+  "seed": 0,
+  "training": {
+    "reward_model_updates": 200,
+    "reward_model_train_pairs": 1120,
+    "reward_model_validation_pairs": 100,
+    "reward_model_validation_accuracy_before": 0.16,
+    "reward_model_validation_accuracy_after": 1.0,
+    "reward_model_training_seconds": 1454,
+    "ppo_iterations": 60,
+    "prompts_per_iteration": 8,
+    "ppo_epochs": 2,
+    "ppo_training_minutes": 14.8
+  },
+  "evaluation": {
+    "base": {
+      "judge": 63.3,
+      "leak_rate": 0.43333333333333335,
+      "on_topic_rate": 1.0,
+      "composite_score": 35.9,
+      "question_mark_rate": 0.23333333333333334,
+      "mean_reply_characters": 1285.8166666666666,
+      "mean_reward_model_score": -1.507
+    },
+    "ppo": {
+      "judge": 53.7,
+      "leak_rate": 0.15,
+      "on_topic_rate": 1.0,
+      "composite_score": 45.6,
+      "question_mark_rate": 0.0,
+      "mean_reply_characters": 243.767,
+      "mean_reward_model_score": 1.489
+    },
+    "generic_control": {
+      "judge": 46.3,
+      "leak_rate": 0.0,
+      "on_topic_rate": 0.08,
+      "composite_score": 3.9
+    }
+  },
+  "notes": [
+    "The composite score improved while judge score and question-asking declined.",
+    "No additional preference-data or reward-shaping experiments are represented.",
+    "No results on the reserved 155-question split or additional seeds are available.",
+    "The original session elapsed time was 156.3 minutes, including time between cells; stage timings above are the printed training durations."
+  ]
+}

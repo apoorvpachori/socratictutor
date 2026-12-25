@@ -1,0 +1,27 @@
+# Original guided notebook; keep the presentation notebook in version control.
+/Apoorv_Socratic_Tutor_PPO.ipynb
+
+# Downloaded datasets, generated experiment artifacts, and model weights.
+/socratic_data/
+/artifacts/
+/socratic_ppo_lora/
+/submission.json
+/history.json
+/replies.json
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Local environments and caches.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Credentials and local configuration.
+.env
+.env.*
+!.env.example
