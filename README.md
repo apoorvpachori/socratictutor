@@ -81,11 +81,6 @@ The saved run used **Transformers 4.57.6, PEFT 0.22.0, and PyTorch 2.14.1+cu130*
 
 Training logs report **24.2 minutes for the reward model** and **14.8 minutes for PPO**. The interactive notebook reported 156.3 elapsed minutes including time between cells. A fresh uninterrupted end-to-end runtime was not measured during this cleanup.
 
-## Implementation scope
-
-This is an adaptation of the [Vizuara AI Labs guided Socratic Tutor notebook](https://github.com/VizuaraAI/RL-in-Production-Bootcamp-Resources/blob/main/phase-2/socratic-alignment/Socratic_Tutor_PPO.ipynb). The project work completed five numerical components—leakage aggregation, preference loss, per-token reward construction, masked GAE, and clipped PPO policy loss—and ran the supplied baseline on a T4. The repository presents the completed implementation, recorded evaluation, and analysis of the resulting behavior.
-
-The upstream project supplies the dataset, model setup, training scaffold, probes, and evaluation protocol. The source notebook's system prompt, training configuration, reward function, and scoring logic are retained. Exercise prompts and duplicate hidden solution cells have been replaced with method documentation. Additional reward-shaping or hard-negative experiments are future work, not reported results.
 
 ## Files
 
