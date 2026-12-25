@@ -89,6 +89,5 @@ socratic_tutor_ppo.ipynb       Completed notebook with recorded outputs
 assets/                       Original training plots
 results/baseline_metrics.json Metrics transcribed from saved outputs
 requirements-colab.txt        Recorded Hugging Face versions and notebook dependencies
-ATTRIBUTION.md                Source and adaptation details
 ```
 
